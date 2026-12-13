@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Still Brewing · The Coffee &amp; Record Room</title>
+<meta name="description" content="Um arquivo independente de café, discos, lugares e outras distrações bonitas. Jazz brasileiro, japonês e coreano, cafés de São Paulo e cadernos de anotação.">
+<meta name="theme-color" content="#fbfaf6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Coffee &amp; Record Room">
+<meta property="og:title" content="Still Brewing · The Coffee &amp; Record Room">
+<meta property="og:description" content="Um arquivo independente de café, discos, lugares e outras distrações bonitas. Jazz brasileiro, japonês e coreano, cafés de São Paulo e cadernos de anotação.">
+<meta property="og:image" content="assets/photos/01-places/hm-food-cafe-republica-closed/tonny-coffee-portrait.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%233255a4'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ff48b0'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%23fbfaf6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Nanum+Pen+Script&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Yusei+Magic&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="zine.css?v=mxm6a3vo">
+</head>
+<body>
+<a class="skip" href="#app" data-i18n="skip">Pular para o conteúdo</a>
+
+<header class="top">
+  <a class="mini" href="#/pt/" data-home aria-label="Still Brewing, número 01 — página inicial"><span>Still</span><span>Brewing</span><i>Nº 01</i></a>
+  <nav aria-label="Principal" data-i18n-aria="navMain"><ul class="nav" id="nav"></ul></nav>
+  <div class="tools">
+    <button class="tbtn" id="open-search" aria-haspopup="dialog"><span aria-hidden="true">⌕</span><span class="lbl" data-i18n="search">buscar</span><kbd>/</kbd></button>
+    <div class="langs" id="langs" role="group" aria-label="Idioma"></div>
+    <button class="tbtn menu-btn" id="open-toc" aria-haspopup="dialog" data-i18n="contents">sumário</button>
+  </div>
+</header>
+
+<div id="fallback-slot"></div>
+<main id="app" tabindex="-1"><div class="loading" aria-live="polite"><div><div class="drip" aria-hidden="true"></div><p>coando…</p></div></div></main>
+
+<footer class="colophon on-ink" id="colophon"></footer>
+
+<!-- player persistente: sobrevive à navegação (SPA). Nada de terceiros carrega antes do clique; nunca toca sozinho. -->
+<section class="player" id="player" aria-label="Player" hidden>
+  <span class="player__tag" id="pl-tag">mixtape</span>
+  <span class="player__reels" aria-hidden="true"><i></i><i></i></span>
+  <div class="player__txt" aria-live="polite"><b id="pl-what"></b><span id="pl-track"></span></div>
+  <div class="player__ctl">
+    <button class="pbtn pmin" id="pl-min" aria-label="Recolher player" aria-expanded="true">–</button>
+    <button class="pbtn" id="pl-close" aria-label="Fechar o player">✕</button>
+  </div>
+  <div class="player__embed" id="pl-embed"></div>
+</section>
+
+<dialog class="search" id="search" aria-labelledby="search-h">
+  <h2 class="sr-only" id="search-h">Busca</h2>
+  <form method="dialog" role="search" onsubmit="return false">
+    <label class="sr-only" for="q">Buscar no arquivo</label>
+    <input id="q" type="search" autocomplete="off" placeholder="Hermeto, V60, kissa…">
+    <button class="search__x" type="button" id="search-x" aria-label="Fechar busca">✕</button>
+  </form>
+  <fieldset class="search__filters" id="search-f"><legend class="sr-only">Tipo de conteúdo</legend></fieldset>
+  <div id="search-out" aria-live="polite"></div>
+</dialog>
+
+<dialog class="toc" id="toc" aria-labelledby="toc-h">
+  <div class="toc__in">
+    <div class="toc__h"><h2 class="d-m" id="toc-h">Sumário · Nº 01</h2><button class="toc__x" id="toc-x" aria-label="Fechar sumário">✕</button></div>
+    <ol id="toc-list"></ol>
+    <div class="langs" id="langs-m" role="group" aria-label="Idioma"></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js?v=mxm6a3vo"></script>
+<script src="art.js?v=mxm6a3vo"></script>
+<script src="app.js?v=mxm6a3vo"></script>
+</body>
+</html>
