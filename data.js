@@ -1144,7 +1144,7 @@ window.CRR = {
    "w": 1200,
    "h": 1429,
    "alt": "Página manuscrita em papel quadriculado, em inglês, sobre a redescoberta da música brasileira, com lista de quatro artistas, um zigue-zague colorido e um desenho de um homem de barba branca e chapéu.",
-   "transcript": "I've recently found myself drawn to some Brazilians music genres and artists. It all started when i found a youtube Channel named as Locabrary. It was like finding a diamond in a sea of AI-generated garbage.\n   Okay, now down to business, HAHAHA!\nthis is a list of some Brazilians artists I've discovered thanks to Sensei's research.\n\n• Antônio Carlos Jobim\n• Hermeto Pascoal\n• Eumir Deodato\n• Azymuth\n\n[desenho: zigue-zague em verde, amarelo, azul e vermelho]\n[desenho: homem de barba branca, óculos e chapéu; seta verde a partir de \"Azymuth\"]"
+   "transcript": ""
   },
   {
    "id": "NOTE-002",
