@@ -113,7 +113,7 @@ window.CRR = {
     [
      "ryuichi-sakamoto",
      "Casa (2001)",
-     "Em 2001, Ryuichi Sakamoto e o casal Morelenbaum gravaram músicas de Jobim na casa dele, no Rio, no piano de cauda dele."
+     "Em 2001, Ryuichi Sakamoto e o casal Morelenbaum gravaram músicas de Jobim na casa de Jobim, no Rio, no piano de cauda do próprio Jobim."
     ],
     [
      "lead:Eumir Deodato",
@@ -324,10 +324,10 @@ window.CRR = {
     "Sakamoto"
    ],
    "notes": [],
-   "lede": "Compositor e pianista japonês que foi do pop eletrônico às trilhas de cinema — e que gravou Tom Jobim no piano do próprio Tom.",
+   "lede": "Compositor e pianista japonês que foi do pop eletrônico às trilhas de cinema — e que gravou músicas de Tom Jobim no piano do próprio Tom.",
    "body": [
     "Em 1978 fundou a Yellow Magic Orchestra com Haruomi Hosono e Yukihiro Takahashi e, no mesmo ano, lançou o primeiro disco solo, Thousand Knives. Em 1983 atuou ao lado de David Bowie em Merry Christmas, Mr. Lawrence, de Nagisa Oshima, e fez a trilha do filme, premiada com o BAFTA. Depois dividiu com David Byrne e Cong Su o Oscar de trilha sonora por O Último Imperador.",
-    "A ponte com o Brasil: em janeiro de 2001, ele se juntou no Rio ao violoncelista Jaques Morelenbaum e à cantora Paula Morelenbaum para gravar Casa, uma homenagem a Jobim. A maior parte do disco foi gravada na casa de Tom, no piano de cauda dele.",
+    "A ponte com o Brasil: em janeiro de 2001, ele se juntou no Rio ao violoncelista Jaques Morelenbaum e à cantora Paula Morelenbaum para gravar Casa, uma homenagem a Jobim. A maior parte do disco foi gravada na casa de Jobim, no piano de cauda do próprio Jobim.",
     "Em março de 2017, depois de tratar um câncer na garganta, lançou async, o primeiro disco de inéditas em cerca de oito anos. O documentário Ryuichi Sakamoto: Coda, de Stephen Nomura Schible, acompanha esse período e a gravação do disco, e estreou no Festival de Veneza do mesmo ano.",
     "Fora da música, fez campanha contra a energia nuclear desde antes de 2011, e com mais força depois do desastre de Fukushima. Em 2007 cofundou a More Trees, organização de reflorestamento. Semanas antes de morrer, escreveu à governadora de Tóquio contra o corte de árvores no projeto de reurbanização de Jingu Gaien. Sakamoto morreu em 28 de março de 2023, aos 71 anos."
    ],
@@ -422,7 +422,7 @@ window.CRR = {
     [
      "antonio-carlos-jobim",
      "Casa (2001)",
-     "Casa é uma homenagem a Tom Jobim, gravada na maior parte na casa dele, no Rio, no piano de cauda dele."
+     "Casa é uma homenagem a Tom Jobim, gravada na maior parte na casa de Jobim, no Rio, no piano de cauda do próprio Jobim."
     ]
    ]
   },
@@ -648,9 +648,25 @@ window.CRR = {
  ],
  "sessions": [
   {
-   "title": "O vídeo favorito",
+   "title": "AI PLAYLISTS ARE BANNED HERE | Jazz Funk, Soul & Brazil vinyl at a Korean craft beer bar",
    "url": "https://youtu.be/oh-CctaoYhQ",
    "fav": true
+  },
+  {
+   "title": "My Grandmother's Bossa Nova Collection | Vinyl Playlist at a Korean Craft Beer Bar",
+   "url": "https://youtu.be/aZyxGDfXXl8"
+  },
+  {
+   "title": "If You are Sick of AI Jazz Playlist | Blue Note Hard Bop vinyl at a korean craft beer bar",
+   "url": "https://youtu.be/CHRWua94l8g"
+  },
+  {
+   "title": "in a Gentrifying Neighborhood | Jazz & Leftfield Playlist",
+   "url": "https://youtu.be/AP_IHj7uf2w"
+  },
+  {
+   "title": "Winter is coming",
+   "url": "https://youtu.be/eBpWQyVjlcA"
   }
  ],
  "places": [
