@@ -52,7 +52,7 @@
       plOpen: "Open player",
       plClose: "Close player",
       soon: "coming soon",
-      fb: [ "Not translated yet.", "Draft English appears where it exists; everything else is the Portuguese original." ]
+      fb: [ "Draft translation.", "Not reviewed yet. Names, record titles and handwritten notes stay in the original." ]
     },
     ja: {
       listening: "試聴室",
@@ -74,7 +74,7 @@
       plOpen: "プレーヤーを開く",
       plClose: "プレーヤーを閉じる",
       soon: "近日公開",
-      fb: [ "このページはまだ翻訳されていません。", "ポルトガル語の原文を表示しています。（この案内文も未校閲の下書きです）" ]
+      fb: [ "翻訳は下書き。", "ネイティブによる校閲はまだです。人名、レコード名、手書きノートは原文のままです。" ]
     },
     ko: {
       listening: "청음실",
@@ -96,7 +96,7 @@
       plOpen: "플레이어 열기",
       plClose: "플레이어 닫기",
       soon: "곧 공개",
-      fb: [ "이 페이지는 아직 번역되지 않았습니다.", "포르투갈어 원문을 표시합니다. (이 안내문도 검토되지 않은 초안입니다)" ]
+      fb: [ "번역 초안입니다.", "아직 원어민 검토를 거치지 않았습니다. 이름, 음반 제목, 손글씨 노트는 원문 그대로 두었습니다." ]
     }
   }, SECTIONS = [ [ "", "home", "01" ], [ "listening", "listening", "04" ], [ "music", "music", "10" ], [ "coffee", "coffee", "16" ], [ "places", "places", "20" ], [ "journal", "journal", "26" ], [ "conversations", "conversations", "32" ], [ "about", "about", "36" ] ];
   let lang = "pt";
@@ -104,7 +104,90 @@
     BR: "BR",
     JP: "JP",
     INT: "UA"
-  }, PK = "#ff48b0", BL = "#3255a4", PA = "#fbfaf6", {cover: cover} = window.CRR_ART, NOTE = id => CRR.notes.find(n => n.id === id), txHTML = n => esc(n.transcript).replace(/\[[^\]]+\]/g, m => `<mark>${m}</mark>`).replace(/⚠[^\n]+/g, m => `<mark>${m}</mark>`), folio = (n, label) => `<p class="folio"><b>${n}</b><span>${label}</span></p>`, crumbs = (...xs) => `<p class="crumbs">${xs.map(([l, p]) => null != p ? `<a href="${href(p)}">${esc(l)}</a>` : `<span aria-current="page">${esc(l)}</span>`).join(" / ")}</p>`, embedOf = u => {
+  }, I18N = window.CRR_I18N || {};
+  function trLookup(k) {
+    const D = I18N[lang];
+    if (!D || !k) return null;
+    if (Object.prototype.hasOwnProperty.call(D.map, k)) return D.map[k];
+    for (const [re, out] of D.re || []) {
+      const m = k.match(re);
+      if (m) return out.replace(/\$(\d)/g, (_, i) => trLookup(m[i]) ?? m[i]);
+    }
+    if (k.includes(" · ") && !k.includes("<")) {
+      let hit = !1;
+      const out = k.split(" · ").map(seg => {
+        const v = Object.prototype.hasOwnProperty.call(D.map, seg) ? D.map[seg] : null;
+        return null != v ? (hit = !0, v) : seg;
+      }).join(" · ");
+      if (hit) return out;
+    }
+    return null;
+  }
+  const ORIG = new Map, hasText = el => [ ...el.childNodes ].some(n => 3 === n.nodeType && n.textContent.trim());
+  function translate(root) {
+    if ("pt" === lang || !I18N[lang] || !root || 1 !== root.nodeType) return;
+    const tag = LANGS[lang][1];
+    !function walk(el) {
+      if (1 !== el.nodeType || /^(SCRIPT|STYLE|TEXTAREA)$/.test(el.tagName)) return;
+      const own = el.getAttribute("lang");
+      if (!own || /^pt/.test(own) || el.hasAttribute("data-tr")) {
+        for (const at of [ "alt", "aria-label", "title", "placeholder" ]) {
+          const v = el.getAttribute(at);
+          if (!v) continue;
+          const o = trLookup(v);
+          if (null != o && o !== v) {
+            const r = ORIG.get(el) || {
+              attrs: {}
+            };
+            at in r.attrs || (r.attrs[at] = v), ORIG.set(el, r), el.setAttribute(at, o);
+          }
+        }
+        if (!el.hasAttribute("data-tr") && "INPUT" !== el.tagName) {
+          if ("text" === el.localName && el.closest("svg")) {
+            const o = trLookup(el.textContent.trim());
+            if (null != o) {
+              const r = ORIG.get(el) || {
+                attrs: {}
+              };
+              r.html ??= el.innerHTML, ORIG.set(el, r), el.textContent = o;
+            }
+            return;
+          }
+          if (hasText(el) && el.querySelector("input, select, textarea, button")) for (const tn of el.childNodes) {
+            if (3 !== tn.nodeType || !tn.textContent.trim()) continue;
+            const o = trLookup(tn.textContent.trim());
+            if (null != o) {
+              const r = ORIG.get(tn) || {
+                attrs: {}
+              };
+              r.text ??= tn.textContent, ORIG.set(tn, r), tn.textContent = tn.textContent.replace(tn.textContent.trim(), o);
+            }
+          } else if (hasText(el)) {
+            const o = trLookup(el.innerHTML.replace(/\s+/g, " ").trim().replace(/#\/(pt|en|ja|ko)\//g, "#/@/"));
+            if (null != o) {
+              const r = ORIG.get(el) || {
+                attrs: {}
+              };
+              return r.html ??= el.innerHTML, r.lang ??= own, ORIG.set(el, r), el.innerHTML = o.replace(/#\/@\//g, `#/${lang}/`), 
+              el.setAttribute("lang", tag), void el.setAttribute("data-tr", "");
+            }
+          }
+          [ ...el.children ].forEach(walk);
+        }
+      }
+    }(root), mo.takeRecords();
+  }
+  const mo = new MutationObserver(recs => {
+    if ("pt" !== lang) for (const r of recs) {
+      const tgt = 1 === r.target.nodeType ? r.target : r.target.parentElement;
+      if (tgt && tgt.hasAttribute("data-tr")) {
+        const o = ORIG.get(tgt);
+        tgt.removeAttribute("data-tr"), o && (null == o.lang ? tgt.removeAttribute("lang") : tgt.setAttribute("lang", o.lang), 
+        ORIG.delete(tgt));
+      }
+      tgt && translate(tgt);
+    }
+  }), PK = "#ff48b0", BL = "#3255a4", PA = "#fbfaf6", {cover: cover} = window.CRR_ART, NOTE = id => CRR.notes.find(n => n.id === id), txHTML = n => esc(n.transcript).replace(/\[[^\]]+\]/g, m => `<mark>${m}</mark>`).replace(/⚠[^\n]+/g, m => `<mark>${m}</mark>`), folio = (n, label) => `<p class="folio"><b>${n}</b><span>${label}</span></p>`, crumbs = (...xs) => `<p class="crumbs">${xs.map(([l, p]) => null != p ? `<a href="${href(p)}">${esc(l)}</a>` : `<span aria-current="page">${esc(l)}</span>`).join(" / ")}</p>`, embedOf = u => {
     let m;
     return u ? (m = u.match(/open\.spotify\.com\/(?:intl-[\w-]+\/)?(playlist|album)\/(\w+)/)) ? {
       prov: "Spotify",
@@ -329,7 +412,13 @@
     }
     const anchor = m[2].split("#")[1];
     path = m[2].split("#")[0].replace(/\/$/, ""), current && current.cleanup && current.cleanup(), 
-    lang = m[1];
+    function() {
+      for (const [el, r] of ORIG) if (el.isConnected) if (null == r.text) {
+        null != r.html && (el.innerHTML = r.html, el.removeAttribute("data-tr"), null == r.lang ? el.removeAttribute("lang") : el.setAttribute("lang", r.lang));
+        for (const [at, v] of Object.entries(r.attrs)) el.setAttribute(at, v);
+      } else el.textContent = r.text;
+      ORIG.clear(), mo.takeRecords();
+    }(), lang = m[1];
     let arg, fn = P.notFound, sec = "";
     for (const [re, f, s] of ROUTES) {
       const r = path.match(re);
@@ -350,7 +439,7 @@
       $("nav[aria-label]").setAttribute("aria-label", t("navMain")), $("[data-home]").setAttribute("href", href("")), 
       $("#fallback-slot").innerHTML = "pt" === lang ? "" : `<p class="fallback" lang="${LANGS[lang][1]}"><b>${esc(UI[lang].fb[0])}</b><span>${esc(UI[lang].fb[1])}</span></p>`, 
       $("#colophon").innerHTML = `<p class="colophon__big" aria-hidden="true">Still Brewing</p>\n      <div class="colophon__grid">\n        <dl><dt>feito em</dt><dd>algum canto do Brasil, provavelmente com café</dd><dt>texto e fotos</dt><dd>Tonny</dd><dt>manuscritos</dt><dd>Tonny, no tablet</dd><dt>JA / KO</dt><dd>rascunho, não revisado</dd></dl>\n        <div><h2>Seções</h2><ul>${SECTIONS.slice(1).map(([p, k]) => `<li><a href="${href(p)}">${esc(t(k))}</a></li>`).join("")}</ul></div>\n        <div><h2>Fora daqui</h2><ul>${CRR.links.map(([k, h, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${k} ${esc(h)} ↗</a> </li>`).join("")}</ul></div>\n      </div>\n      `;
-    }(sec);
+    }(sec), translate(document.body);
     const title = (app.querySelector("h1")?.innerText || "").replace(/\s+/g, " ").trim();
     document.title = (fn === P.home ? "Still Brewing" : title + " · Still Brewing") + " · The Coffee & Record Room", 
     anchor ? document.getElementById(anchor)?.scrollIntoView() : window.scrollTo(0, 0), 
@@ -399,7 +488,7 @@
     })), ...CRR.places.map(p => ({
       k: "lugar",
       title: p.name,
-      sub: [ p.hood, p.city, p.closed ? "fechou" : "radar" === p.visit ? "na lista, não visitado" : "visitado" ].filter(Boolean).join(" · "),
+      sub: [ p.hood, p.city && !p.city.includes("?") ? p.city : "", p.closed ? "fechou" : "radar" === p.visit ? "na lista, não visitado" : "visitado" ].filter(Boolean).join(" · "),
       p: "places/" + p.slug
     })), ...CRR.fnt.filter(f => f.pub).map(f => ({
       k: "nota",
@@ -492,5 +581,9 @@
   }), document.addEventListener("keydown", e => {
     "/" !== e.key || /input|textarea|select/i.test(document.activeElement.tagName) || sDlg.open || (e.preventDefault(), 
     openSearch());
-  }), window.addEventListener("hashchange", route), route();
+  }), window.addEventListener("hashchange", route), route(), mo.observe(document.body, {
+    childList: !0,
+    subtree: !0,
+    characterData: !0
+  });
 })();

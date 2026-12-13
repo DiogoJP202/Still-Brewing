@@ -37,7 +37,7 @@
 html { scroll-padding-top: 60px; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--type); font-size: 17px; line-height: 1.5; padding-bottom: calc(var(--player-h) + 24px); -webkit-text-size-adjust: 100%; }
 html:lang(ja) body, html:lang(ko) body { line-break: strict; }
-:lang(ja) { word-break: normal; line-break: strict; }
+:lang(ja) { word-break: auto-phrase; line-break: strict; }
 :lang(ko) { word-break: keep-all; }
 .hand-ja { font-family: var(--hand-ja); } .hand-ko { font-family: var(--hand-ko); }
 a { color: inherit; text-underline-offset: .16em; text-decoration-thickness: 1.5px; }
@@ -82,6 +82,7 @@ html.review :is(div, li, dt, dd, dl).rv { outline: 2px dashed var(--ink); outlin
 .prose { font-family: var(--read); font-variation-settings: "opsz" 16, "wdth" 100; font-size: clamp(18px, 1.25vw, 20px); line-height: 1.62; max-width: 64ch; }
 .prose p { margin: 0 0 1.05em; }
 .prose p:first-child::first-letter { font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 96; float: left; font-size: 4.1em; line-height: .78; margin: .06em .08em 0 0; color: var(--blue); }
+.prose p:first-child:lang(ja)::first-letter, .prose p:first-child:lang(ko)::first-letter { float: none; font-size: inherit; line-height: inherit; margin: 0; color: inherit; font-weight: inherit; font-variation-settings: normal; }
 :lang(ja) .prose, .prose:lang(ja) { line-height: 1.9; max-width: 38em; }
 :lang(ko) .prose, .prose:lang(ko) { line-height: 1.8; max-width: 40em; }
 
