@@ -1165,5 +1165,261 @@ window.CRR = {
    "transcript": "[bandeira coreana] Locabrary / 로케브러리\nis not a dj crew. / is not a label. / is not a background playlist.\n\"Since March 202?\"  [data pouco legível]\nBy tom [nome em coreano]\n\nLocabray is an audiovisual and music curation project.\n|| Every space has its own playlist.\nBasically they explore locations and environments and tell its story though music and playlists.\n\n[mapa mental ao redor de \"mix\"]\n– Independent cultural documentary.\n– Audiovisual archiving of urban spaces.\n– human music curation.\n– Environment photography and cinematography.\n– Preservation of analog culture and vinyl records.\n– Promotion of local establishments and cultures.\n\n[bandeira brasileira] Brazilian Musics\nAntônio Carlos Jobim — Wave, meditation, Brazil\nAstrud Gilberto — Once i loved\nJoão Gilberto — O grande amor\nLuiz Bonfá — Perdido de Amor\n\n[símbolo \"AI\" riscado]\n– \"If you are sick of AI jazz playlists\"\n– \"AI playlists are banned here\"\n– \"til AI replaces us and jazz\"\n– \"the opposite of an AI playlist\"\n\n★ My favorite productions ★\n• My Grandmother's Bossa Nova collection;\n• If you are sick of ai jazz playlist\n• In a Gentrifying Neighborhood\n• Winter is coming"
   }
  ],
- "collections": []
+ "collections": [],
+ "diary": {
+  "opening": {
+   "pt": "Três cafés, quatro desenhos e um leve gosto de panetone.",
+   "en": "Three coffees, four sketches and a hint of panettone.",
+   "ja": "コーヒーを3杯、スケッチを4枚。それから、ほんのりパネトーネの後味。",
+   "ko": "커피 세 잔, 그림 네 점, 그리고 은은하게 남은 파네토네 맛."
+  },
+  "entries": [
+   {
+    "slug": "iced-v60-the-coffee",
+    "order": 1,
+    "title": {
+     "pt": "V60 gelado",
+     "en": "Iced V60",
+     "ja": "アイスV60",
+     "ko": "아이스 V60"
+    },
+    "observed": {
+     "text": "ザ・コーヒー",
+     "lang": "ja",
+     "of": "house"
+    },
+    "house": "The Coffee",
+    "place": "the-coffee",
+    "spot": "Liberdade Station",
+    "method": "v60",
+    "rating": {
+     "value": 9,
+     "later": true
+    },
+    "line": {
+     "pt": "O aroma chegou antes do primeiro gole.",
+     "en": "The aroma got there before the first sip.",
+     "ja": "ひと口目より先に、香りが届いた。",
+     "ko": "첫 모금보다 향이 먼저 왔다."
+    },
+    "reading": {
+     "pt": [
+      "Antes mesmo de dar o primeiro gole, já tinha reparado no aroma. O café era suave, quase sem amargor. Exatamente o que eu queria num dia de sol como hoje.",
+      "Senti também uma acidez de leve, que combinou muito bem com a doçura natural do café."
+     ],
+     "en": [
+      "I noticed the aroma before I even took a sip. The coffee was smooth, with barely any bitterness. Exactly what I wanted on a sunny day like today.",
+      "There was a little tartness, too. It went really well with the coffee’s natural sweetness."
+     ],
+     "ja": [
+      "ひと口飲む前に、まず香りに気づいた。口当たりはなめらかで、苦みはほとんどない。今日みたいによく晴れた日に、ちょうどこんなコーヒーが飲みたかった。",
+      "かすかな酸味もあって、コーヒーの自然な甘みとよく合っていた。"
+     ],
+     "ko": [
+      "한 모금 마시기도 전에 향이 먼저 느껴졌다. 부드럽고 쓴맛은 거의 없었다. 오늘처럼 햇살 좋은 날에 딱 마시고 싶었던 커피였다.",
+      "살짝 새콤한 맛도 났는데, 커피 본연의 단맛과 참 잘 어울렸다."
+     ]
+    },
+    "transcript": "V60 Iced Coffee\nthe Coffee. ザ・コーヒー\nliberdade Station\n\n[drawing: a cup with ice cubes, \"the coffee.\" written on it]\n\nthe aroma was the first thing i notice, even before the first sip. the coffee was smooth, with very little bitterness, and exacty what i wanted on a sunny [drawing: a small yellow sun] day like today. I also picked up a little tartness the went really well with the coffee's natural sweetness.",
+    "image": {
+     "src": "assets/notebooks/diary/iced-v60-the-coffee.webp",
+     "w": 1200,
+     "h": 962,
+     "alt": {
+      "pt": "Página de caderno quadriculado: um copo de café com gelo desenhado à esquerda, “Liberdade Station” em verde, o nome da cafeteria em alfabeto latino e em japonês e um pequeno sol amarelo junto da frase sobre o dia.",
+      "en": "A page of grid paper: a drawing of an iced coffee on the left, “Liberdade Station” in green, the café’s name in Latin and Japanese script, and a small yellow sun beside the line about the day.",
+      "ja": "方眼ノートのページ。左に氷入りコーヒーの絵、緑色で「Liberdade Station」、英字と日本語の店名、晴れた日の一文のそばに小さな黄色い太陽。",
+      "ko": "모눈종이 노트 한 쪽. 왼쪽에 얼음이 든 커피 그림, 초록색으로 쓴 “Liberdade Station”, 영문과 일본어로 적은 카페 이름, 날씨를 적은 문장 옆의 작은 노란 해."
+     }
+    },
+    "details": [
+     {
+      "use": "index",
+      "x": 32,
+      "y": 78,
+      "w": 240,
+      "h": 288
+     },
+     {
+      "use": "page",
+      "after": "p1",
+      "x": 946,
+      "y": 573,
+      "w": 55,
+      "h": 52
+     }
+    ],
+    "terms": [
+     "v60 gelado",
+     "iced v60",
+     "café gelado",
+     "iced coffee",
+     "アイスコーヒー",
+     "아이스 커피",
+     "아이스커피",
+     "더커피"
+    ]
+   },
+   {
+    "slug": "hana-1908",
+    "order": 2,
+    "title": {
+     "pt": "Hana",
+     "en": "Hana",
+     "ja": "Hana",
+     "ko": "Hana"
+    },
+    "observed": {
+     "text": "花（はな）",
+     "lang": "ja",
+     "of": "title"
+    },
+    "house": "1908 Coffee Station",
+    "place": "1908-coffee-station",
+    "rating": {
+     "value": 7
+    },
+    "line": {
+     "pt": "Era o café ou já era o Natal?",
+     "en": "Was it the coffee, or was it already Christmas?",
+     "ja": "コーヒーのせい？それとも、もうクリスマス？",
+     "ko": "커피였을까, 벌써 크리스마스였을까?"
+    },
+    "reading": {
+     "pt": [
+      "Gostei do amargor desse café. No finalzinho, senti um pouco de baunilha. Agora, não sei se foi o espírito natalino, mas um tempinho depois de tomar o café fiquei com gosto de panetone na boca.",
+      "Depois do primeiro gole, o amargor apareceu mais. Continuou uma delícia."
+     ],
+     "en": [
+      "I liked the bitterness of this one. There was a hint of vanilla at the finish. I don’t know if it was the Christmas spirit, but a little while later I could taste panettone.",
+      "After the first sip, the bitterness came through more. Still delicious."
+     ],
+     "ja": [
+      "このコーヒーの苦み、好きだな。飲んだあとに、ほんのりバニラを感じた。クリスマス気分のせいかもしれないけど、しばらくしたら口の中にパネトーネの味が残っていた。",
+      "最初のひと口のあと、苦みが少しはっきりしてきた。それでもやっぱり、おいしかった。"
+     ],
+     "ko": [
+      "이 커피의 쌉쌀한 맛이 좋았다. 끝에 바닐라 향이 살짝 느껴졌다. 크리스마스 기분 탓인지는 모르겠지만, 조금 지나니 입안에 파네토네 맛이 남았다.",
+      "첫 모금을 마신 뒤로는 쓴맛이 좀 더 뚜렷해졌다. 그래도 역시 맛있었다."
+     ]
+    },
+    "transcript": "haná 花 (はな)\n7/10 [an asterisk and two small strokes]\n\n[drawing: a small steaming cup]\n\nIt's a delicious coffee, a good bitter drink. It has a hint of vanilla on the finish. I don't know if it's just the Christmas spirit, but a little while after drinking it, the coffe left a panettone aftertaste in my mouth. After the first [hard to read] sip, the bitterness becomes more noticeable, yet it's still delicious",
+    "image": {
+     "src": "assets/notebooks/diary/hana-1908.webp",
+     "w": 1200,
+     "h": 959,
+     "alt": {
+      "pt": "Página de caderno quadriculado: uma xícara fumegante no canto esquerdo, “haná” e 花 (はな) em rosa e a nota 7/10 em amarelo. O texto, em inglês, ocupa o resto da página.",
+      "en": "A page of grid paper: a steaming cup in the left corner, “haná” and 花 (はな) in pink, and 7/10 in yellow. Handwritten text in English fills the rest of the page.",
+      "ja": "方眼ノートのページ。左上に湯気の立つカップ、ピンクで「haná」と「花 (はな)」、黄色で「7/10」。残りは英語の手書き文。",
+      "ko": "모눈종이 노트 한 쪽. 왼쪽 위에 김이 나는 잔, 분홍색으로 쓴 “haná”와 花 (はな), 노란색 7/10. 나머지는 영어 손글씨."
+     }
+    },
+    "details": [
+     {
+      "use": "index",
+      "x": 20,
+      "y": 60,
+      "w": 186,
+      "h": 226
+     },
+     {
+      "use": "page",
+      "after": "title",
+      "x": 20,
+      "y": 30,
+      "w": 890,
+      "h": 251,
+      "wide": true
+     }
+    ],
+    "terms": [
+     "panetone",
+     "panettone",
+     "はな",
+     "hana",
+     "haná",
+     "natal",
+     "christmas",
+     "baunilha",
+     "vanilla"
+    ]
+   },
+   {
+    "slug": "v60-we-coffee",
+    "order": 3,
+    "title": {
+     "pt": "V60",
+     "en": "V60",
+     "ja": "V60",
+     "ko": "V60"
+    },
+    "house": "We Coffee",
+    "method": "v60",
+    "rating": {
+     "value": 5
+    },
+    "line": {
+     "pt": "Uma xícara bem grande. Um café bem suave.",
+     "en": "A pretty big cup. A pretty mild coffee.",
+     "ja": "かなり大きなカップ。とてもまろやかなコーヒー。",
+     "ko": "꽤 큰 잔. 아주 부드러운 커피."
+    },
+    "reading": {
+     "pt": [
+      "A primeira coisa que reparei foi na cor. Um café bem escuro, numa xícara das grandes. Dei um gole e senti a língua um pouquinho oleosa.",
+      "O café era bem suave, com um amargor de leve. E é isso, acho. Não consegui identificar nenhuma nota em particular."
+     ],
+     "en": [
+      "The first thing I noticed was how dark the coffee looked. It came in a pretty big cup. After a sip, my tongue felt slightly oily.",
+      "It was mild, with just a little bitterness. That’s about it, really. I couldn’t pick out any particular tasting notes."
+     ],
+     "ja": [
+      "まず目についたのは、コーヒーの色の濃さ。カップもかなり大きい。ひと口飲むと、舌にほんの少し油っぽさが残った。",
+      "味はとてもまろやかで、苦みはほんの少し。感想はそれくらいかな。これといった風味は、わからなかった。"
+     ],
+     "ko": [
+      "처음 눈에 들어온 건 커피의 짙은 색이었다. 잔도 꽤 컸다. 한 모금 마시고 나니 혀에 살짝 기름기가 남는 느낌이 들었다.",
+      "맛은 아주 부드러웠고 쓴맛은 살짝 났다. 음, 그게 다인 것 같다. 딱히 어떤 맛이라고 짚어 내기는 어려웠다."
+     ]
+    },
+    "transcript": "5/10\n\nV60 Cup of coffee\n\n[drawing: a cup seen from above]\n\nAt first glance, it was a really dark coffe served in a rather large cup.\nAfter taking a sip, I notice a sightly oily sensation on my tongue. the coffe was quite mild, with a subtle bitterness.\nNot much else to add, really. I couldn't pick out any particular distinct tasting notes.\n\n[drawing: a second cup, seen from the side, steaming, on a saucer]",
+    "image": {
+     "src": "assets/notebooks/diary/v60-we-coffee.webp",
+     "w": 1200,
+     "h": 1558,
+     "alt": {
+      "pt": "Página vertical de caderno quadriculado: ao lado do texto, uma xícara vista de cima; no rodapé, outra vista de lado, com vapor e pires. A nota 5/10 aparece no alto, em amarelo.",
+      "en": "A tall page of grid paper: beside the text, a cup seen from above; at the bottom, another cup seen from the side, with steam and a saucer. 5/10 is written at the top in yellow.",
+      "ja": "縦長の方眼ノートのページ。文章の横に真上から見たカップ、下には湯気とソーサーのある横から見たカップ。上に黄色で「5/10」。",
+      "ko": "세로로 긴 모눈종이 노트 한 쪽. 글 옆에는 위에서 내려다본 잔, 아래에는 김이 나고 받침이 있는 옆모습의 잔. 위쪽에 노란색으로 5/10."
+     }
+    },
+    "details": [
+     {
+      "use": "index",
+      "x": 26,
+      "y": 122,
+      "w": 270,
+      "h": 270
+     },
+     {
+      "use": "page",
+      "after": "text",
+      "x": 38,
+      "y": 1062,
+      "w": 462,
+      "h": 492
+     }
+    ],
+    "terms": [
+     "wecoffee",
+     "v60 quente",
+     "pour over",
+     "コーヒー",
+     "커피"
+    ]
+   }
+  ]
+ }
 };

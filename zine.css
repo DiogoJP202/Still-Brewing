@@ -69,9 +69,9 @@ html.review :is(div, li, dt, dd, dl).rv { outline: 2px dashed var(--ink); outlin
 
 /* tipos de display: um único eixo de expressão (wdth/opsz), três tamanhos que importam */
 .d-xxl, .d-xl, .d-l, .d-m { font-family: var(--disp); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 96; margin: 0; }
-.d-xxl { font-size: clamp(76px, 15vw, 260px); line-height: .78; letter-spacing: -.045em; }
-.d-xl  { font-size: clamp(52px, 8.4vw, 140px); line-height: .84; letter-spacing: -.04em; }
-.d-l   { font-size: clamp(36px, 4.6vw, 76px); line-height: .9; letter-spacing: -.03em; }
+.d-xxl { font-size: clamp(76px, 15vw, 260px); line-height: .84; letter-spacing: -.01em; }
+.d-xl  { font-size: clamp(52px, 8.4vw, 140px); line-height: .9; letter-spacing: -.01em; }
+.d-l   { font-size: clamp(36px, 4.6vw, 76px); line-height: .96; letter-spacing: -.01em; }
 .d-m   { font-size: clamp(24px, 2.4vw, 36px); line-height: 1; letter-spacing: -.015em; font-variation-settings: "wdth" 85, "opsz" 48; }
 :lang(ja).d-xxl, :lang(ja) .d-xxl, :lang(ko).d-xxl, :lang(ko) .d-xxl { letter-spacing: 0; line-height: 1.02; }
 :lang(ja) .d-xl, :lang(ko) .d-xl, :lang(ja) .d-l, :lang(ko) .d-l { letter-spacing: 0; line-height: 1.12; }
@@ -265,7 +265,7 @@ a.menu-row:hover > :first-child { background: var(--hl); }
 .cover__photo img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 40%; }
 .cover__photo figcaption { font-size: 13px; margin-top: 8px; max-width: 46ch; }
 .hook { grid-column: 1; grid-row: 3; position: relative; z-index: 3; padding: 2.6vw 3vw 0 0; display: flex; flex-direction: column; gap: 16px; }
-.hook__h { margin: 0; font-family: var(--disp); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 96; font-size: clamp(34px, 3.8vw, 62px); line-height: .9; letter-spacing: -.03em; }
+.hook__h { margin: 0; font-family: var(--disp); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 96; font-size: clamp(34px, 3.8vw, 62px); line-height: .95; letter-spacing: -.01em; }
 .hook__h em { font-style: normal; background: var(--hl); }
 .lines { display: flex; flex-direction: column; gap: 0; border-top: var(--rule); }
 .line { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; text-decoration: none; border-bottom: var(--rule); padding: 9px 0; font-family: var(--disp); font-weight: 600; font-variation-settings: "wdth" 85, "opsz" 48; font-size: clamp(18px, 1.6vw, 25px); line-height: 1.05; letter-spacing: -.01em; }
@@ -601,7 +601,7 @@ a.menu-row:hover > :first-child { background: var(--hl); }
 /* ---------- ESPECIAL ---------- */
 .special { display: grid; grid-template-columns: 4fr 8fr; gap: var(--m); padding: var(--s7) var(--m) var(--s8); border-bottom: var(--rule-heavy); align-items: start; }
 .special__note { margin: 0; position: sticky; top: 76px; }
-.special__note img { display: block; width: 100%; height: auto; max-height: calc(100vh - 140px); object-fit: contain; object-position: top left; border: var(--rule); box-shadow: 10px 10px 0 var(--pink); background: #fff; }
+.special__note img { display: block; width: auto; max-width: 100%; height: auto; max-height: calc(100vh - 140px); object-fit: contain; object-position: top left; border: var(--rule); box-shadow: 10px 10px 0 var(--pink); background: #fff; }
 .special__note figcaption { font-size: 13px; margin-top: 12px; }
 .special__body { max-width: 860px; }
 .special .facade { margin-top: 18px; }
@@ -796,3 +796,102 @@ a.menu-row:hover > :first-child { background: var(--hl); }
   .player { grid-template-columns: minmax(0, 1fr) auto; }
   .player__embed iframe { border-radius: 8px; }
 }
+
+/* ================= DIÁRIO DE CAFÉS ================= */
+/* linha do diário: Balcão, V60 e Lugares */
+.dgroup { padding: 14px 0 10px; }
+.board__menu h3.d-m { border: 0; padding: 0; margin: 0; text-transform: none; font-size: clamp(26px, 2.4vw, 36px); font-weight: 800; letter-spacing: -.01em; }
+.dgroup__o { margin: 6px 0 12px; font-size: 16px; max-width: 46ch; }
+.dl { list-style: none; margin: 0; padding: 0; border-top: var(--rule); }
+.dl li { border-bottom: var(--rule); }
+.dl__a { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 18px; align-items: center; padding: 10px 0; text-decoration: none; min-height: 72px; }
+.dl__pic { display: grid; place-items: center; }
+.dl__img { width: 100%; height: 112px; object-fit: contain; mix-blend-mode: multiply; transition: transform var(--t-mid) var(--ease); }
+.dl__a:hover .dl__img, .dl__a:focus-visible .dl__img { transform: rotate(-3deg) scale(1.04); }
+.dl__t { display: grid; gap: 2px; }
+.dl__t b { font-family: var(--disp); font-weight: 800; font-size: clamp(22px, 1.9vw, 28px); line-height: 1.05; justify-self: start; }
+.dl__a:hover b { background: var(--hl); }
+.dl__h { font-size: 14px; }
+.dl__l { font-size: 16px; line-height: 1.35; margin-top: 4px; }
+
+/* leitura: papel à esquerda, texto à direita. No HTML o texto vem primeiro. */
+.diary { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s6) var(--m); padding: var(--s5) var(--m) var(--s8); border-bottom: var(--rule-heavy); max-width: 1544px; margin-inline: auto; align-items: start; }
+.diary__t { grid-column: 2; grid-row: 1; }
+.diary__p { grid-column: 1; grid-row: 1 / span 2; margin: 0; }
+.diary__x { grid-column: 2; grid-row: 2; }
+.diary__p img { display: block; width: 100%; height: auto; border: var(--rule); box-shadow: 10px 10px 0 var(--blue); background: #e6e6e6; }
+.diary__p figcaption { margin-top: 24px; }
+.diary h1 { margin: 14px 0 0; }
+.diary__o { margin: 8px 0 0; font-size: 26px; line-height: 1.2; }
+.diary__h { margin: 12px 0 0; font-size: 18px; display: flex; flex-wrap: wrap; gap: 2px 14px; align-items: baseline; }
+.diary__h b { font-family: var(--disp); font-weight: 700; font-size: 22px; }
+.diary__h + .small { margin: 4px 0 0; }
+.diary .pull { margin: 22px 0 16px; }
+.diary__r { max-width: 60ch; font-family: var(--read); font-size: clamp(18px, 1.35vw, 21px); line-height: 1.5; }
+.diary__r p { margin: 0 0 .8em; }
+.diary__r:lang(ja), .diary__r :lang(ja) { max-width: 34em; line-height: 1.8; }
+.diary__r :lang(ko) { line-height: 1.7; }
+.diary__n { margin: 22px 0 0; padding-top: 12px; border-top: var(--rule); font-size: 16px; }
+.diary__n b { font-family: var(--disp); font-weight: 800; font-size: 28px; line-height: 1; margin-left: 6px; white-space: nowrap; }
+.diary__n small { display: block; font-size: 14px; margin-top: 4px; }
+.diary__cut { display: block; height: auto; max-width: min(100%, 300px); margin: 22px 0 0; mix-blend-mode: multiply; }
+.diary__cut--wide { max-width: 100%; }
+.diary__x .rel { grid-template-columns: 1fr 1fr; margin-top: 28px; }
+.fbk { display: inline-block; border: 1.5px dashed var(--ink); padding: 2px 8px; }
+.imgerr { border: 2px dashed var(--ink); padding: 28px 20px; margin: 0; background: var(--paper-2); color: var(--ink); }
+.viewer__k { margin-left: auto; }
+.viewer__near { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+@media (min-width: 861px) { .diary:not(.diary--tall) .diary__p { position: sticky; top: 76px; } }
+@media (max-width: 1100px) { .diary { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (max-width: 860px) {
+  .diary { grid-template-columns: minmax(0, 1fr); padding-bottom: var(--s7); }
+  .diary__t, .diary__p, .diary__x { grid-column: 1; grid-row: auto; }
+  .diary__p { max-width: 620px; }
+  .diary__p img { box-shadow: 6px 6px 0 var(--blue); }
+  .diary__x .rel { grid-template-columns: 1fr; }
+  .dl__a { grid-template-columns: 72px minmax(0, 1fr); gap: 14px; }
+  .dl__img { height: 84px; }
+  .viewer__k { display: none; }
+}
+@media (min-width: 861px) { .diary__cut--wide { display: none; } } /* no desktop o papel está ao lado: o recorte só repetiria */
+@media (max-width: 360px) {
+  .dl__a { grid-template-columns: 56px minmax(0, 1fr); }
+  .top { gap: 8px; } .tools { gap: 6px; } .mini { font-size: 23px; }
+}
+.dl__img, .diary__cut { filter: brightness(1.11); } /* o cinza do papel some no papel do site; a tinta e a grade ficam */
+.diary__r .diary__cut { display: inline-block; width: 46px; margin: -14px 0 -8px 8px; vertical-align: middle; }
+
+/* Notas: páginas do balcão. Duas deitadas empilhadas, a alta ao lado — por formato, não por posição */
+.nbd { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-auto-flow: dense; gap: var(--s6) var(--g); align-items: start; margin-top: var(--s5); max-width: 1100px; }
+.nbd__a { display: block; text-decoration: none; grid-column: 1; }
+.nbd__a--tall { grid-column: 2; grid-row: span 2; }
+.nbd__a img { display: block; width: 100%; height: auto; border: var(--rule); background: #e6e6e6; transition: box-shadow var(--t-mid) var(--ease); }
+.nbd__a:hover img, .nbd__a:focus-visible img { box-shadow: 8px 8px 0 var(--pink); }
+.nbd__a b { display: block; font-family: var(--disp); font-weight: 800; font-size: 22px; line-height: 1.1; margin-top: 12px; }
+.nbd__a small { font-size: 14px; }
+.place__had { max-width: 640px; margin-top: 44px; }
+
+/* capa no celular: pista do que há na edição, na coluna vazia ao lado da foto */
+.cover__tab { display: none; }
+.cover__tab [aria-hidden] { text-orientation: upright; }
+@media (max-width: 860px) {
+  .cover__tab { display: grid; place-items: center; position: absolute; left: var(--m); top: calc(27vw * 1.52 + 96px); width: calc(14vw - 10px); min-width: 36px; padding: 14px 0; writing-mode: vertical-rl; text-decoration: none; font-family: var(--disp); font-weight: 700; font-size: 17px; line-height: 1; background: var(--hl); border: 2px solid var(--ink); z-index: 3; }
+  .nbd { grid-template-columns: minmax(0, 1fr); }
+  .nbd__a--tall { grid-column: 1; grid-row: auto; }
+}
+.toc .langs { margin: 16px 0 6px; }
+.toc .langs a { padding: 10px 12px; font-size: 15px; }
+.langs--f { border-color: var(--paper); width: max-content; max-width: 100%; margin: 0 0 28px; }
+.langs--f a { padding: 9px 12px; font-size: 14px; border-color: var(--paper); }
+.langs--f a[aria-current="true"] { background: var(--paper); color: var(--ink); }
+.langs--f a:hover:not([aria-current="true"]) { color: var(--ink); }
+
+/* japonês e coreano: nunca com espaçamento negativo pensado para letra latina */
+:is(html:lang(ja), html:lang(ko)) :is(.hook__h, .cast__n, .toc li a, .divider h3, .pcard h3, .line, .fnts .t, .art__t, .chips li, .menu-row > :first-child, .d-m, .article h2, .artist__title):not(:lang(en)) { letter-spacing: 0; }
+:is(html:lang(ja), html:lang(ko)) .hook__h:not(:lang(en)) { line-height: 1.15; }
+/* rede de segurança: título nunca empurra a página para o lado */
+.d-xxl, .d-xl, .d-l, .d-m, .hook__h, .pull { overflow-wrap: anywhere; min-width: 0; }
+@media (max-width: 360px) { .langs--f a { padding: 9px 7px; font-size: 13px; } }
+/* sem a fonte do logotipo (rede ruim, bloqueio), uma reserva mais estreita: a capa não corta */
+@font-face { font-family: "Logo reserva"; src: local("Arial Bold"), local("Arial"), local("Helvetica Neue Bold"), local("Roboto Bold"), local("Roboto"); size-adjust: 72%; }
+.mast, .mini { font-family: "Bricolage Grotesque", "Logo reserva", sans-serif; }
